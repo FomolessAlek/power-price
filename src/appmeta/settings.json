@@ -1,0 +1,133 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "zone": {
+      "label": "Market zone",
+      "description": "The day-ahead market zone your electricity price follows.",
+      "type": "enum",
+      "default": "ES",
+      "options": [
+        {
+          "value": "ES",
+          "label": "Spain"
+        },
+        {
+          "value": "PT",
+          "label": "Portugal"
+        },
+        {
+          "value": "FR",
+          "label": "France"
+        },
+        {
+          "value": "DE-LU",
+          "label": "Germany / Luxembourg"
+        },
+        {
+          "value": "AT",
+          "label": "Austria"
+        },
+        {
+          "value": "BE",
+          "label": "Belgium"
+        },
+        {
+          "value": "NL",
+          "label": "Netherlands"
+        },
+        {
+          "value": "CH",
+          "label": "Switzerland"
+        },
+        {
+          "value": "IT-North",
+          "label": "Italy North"
+        },
+        {
+          "value": "PL",
+          "label": "Poland"
+        },
+        {
+          "value": "CZ",
+          "label": "Czechia"
+        },
+        {
+          "value": "SK",
+          "label": "Slovakia"
+        },
+        {
+          "value": "HU",
+          "label": "Hungary"
+        },
+        {
+          "value": "SI",
+          "label": "Slovenia"
+        },
+        {
+          "value": "HR",
+          "label": "Croatia"
+        },
+        {
+          "value": "RO",
+          "label": "Romania"
+        },
+        {
+          "value": "GR",
+          "label": "Greece"
+        },
+        {
+          "value": "DK1",
+          "label": "Denmark West"
+        },
+        {
+          "value": "DK2",
+          "label": "Denmark East"
+        },
+        {
+          "value": "SE3",
+          "label": "Sweden SE3"
+        },
+        {
+          "value": "SE4",
+          "label": "Sweden SE4"
+        },
+        {
+          "value": "NO1",
+          "label": "Norway NO1"
+        },
+        {
+          "value": "FI",
+          "label": "Finland"
+        },
+        {
+          "value": "EE",
+          "label": "Estonia"
+        },
+        {
+          "value": "LV",
+          "label": "Latvia"
+        },
+        {
+          "value": "LT",
+          "label": "Lithuania"
+        }
+      ]
+    },
+    "unit": {
+      "label": "Show price in",
+      "type": "enum",
+      "default": "kwh",
+      "options": [
+        {
+          "value": "kwh",
+          "label": "EUR per kWh"
+        },
+        {
+          "value": "mwh",
+          "label": "EUR per MWh"
+        }
+      ]
+    }
+  }
+}

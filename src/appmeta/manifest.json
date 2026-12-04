@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.fomolessalek.power",
+  "name": "Power Price",
+  "version": "1.0.0",
+  "api_version": "27.9.0",
+  "description": "Live electricity price and the cheapest hours of the day",
+  "author": "Alessandro"
+}
